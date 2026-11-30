@@ -1327,7 +1327,7 @@ with main:
                 '재실': len(x['people']),
                 '외출': len(x['outing']),
                 'QR 등록': len(x['qr']),
-                '전력(W)': power(x),
+                '현재 소비 전력(W)': power(x),
                 '전류(A)': round(measured_current(x), 2),
                 '잠금': '잠금' if locked(n) else '해제'
             }
